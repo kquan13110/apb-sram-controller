@@ -1,0 +1,83 @@
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local archives and extracted originals
+*.zip
+/apb-205_v2/
+/Báo cáo thực tập_Đỗ Khánh Quân_20214058.pdf
+
+# Simulation outputs
+/build/
+/simv
+simv
+*.vcd
+*.fst
+*.fsdb
+*.wlf
+*.wdb
+*.vpd
+*.lxt
+*.lxt2
+transcript
+vsim.wlf
+work/
+modelsim.ini
+questa/
+*.ucdb
+*.vstf
+
+# Logs and temporary files
+*.log
+*.jou
+*.cmd
+*.key
+*.history
+*.tmp
+*.bak
+*.rpt~
+*.Zone.Identifier
+*Zone.Identifier
+
+# Cadence/Xcelium/Incisive
+xcelium.d/
+INCA_libs/
+irun.*
+xrun.*
+*.shm/
+waves.shm/
+*.dsn
+*.trn
+
+# Synopsys/VCS
+csrc/
+simv.daidir/
+ucli.key
+DVEfiles/
+*.vpd
+
+# Verilator
+obj_dir/
+*.verilator*
+
+# Yosys/OpenLane/OpenROAD generated outputs
+/runs/
+/tmp/
+/results/
+/objects/
+/logs/
+/reports/openlane/
+openlane.log
+openroad.log
+reports/**/*.log
+reports/**/*.tmp
+
+# Large/generated macro intermediate data
+macros/**/tmp/
+macros/**/*.log
+

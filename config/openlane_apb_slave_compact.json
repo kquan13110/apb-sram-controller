@@ -1,0 +1,14 @@
+{
+    "DESIGN_NAME": "apb_slave",
+    "VERILOG_FILES": ["dir::../rtl/apb_slave.v", "dir::../macros/sky130_sram_256x4_1r1w/sky130_sram_256x4_1r1w.v"],
+    "CLOCK_PORT": "pclk",
+    "CLOCK_PERIOD": 5,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 50, 50],
+    "//FP_CORE_UTIL": 50,
+    "VDD_NETS": "vccd1",
+    "GND_NETS": "vssd1",
+    "//RUN_MAGIC_DRC": false,
+    "ERROR_ON_MAGIC_DRC": false
+}
+  

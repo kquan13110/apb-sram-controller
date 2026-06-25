@@ -1,0 +1,6 @@
+
+16. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\apb_slave.\pready' from process `\apb_slave.$proc$/home/lroot/apb/apb-205/apb_slave.v:53$22'.
+No latch inferred for signal `\apb_slave.\nxt' from process `\apb_slave.$proc$/home/lroot/apb/apb-205/apb_slave.v:53$22'.
+No latch inferred for signal `\apb_slave.\acc_ena' from process `\apb_slave.$proc$/home/lroot/apb/apb-205/apb_slave.v:53$22'.
+No latch inferred for signal `\apb_slave.\nxcnt' from process `\apb_slave.$proc$/home/lroot/apb/apb-205/apb_slave.v:53$22'.
